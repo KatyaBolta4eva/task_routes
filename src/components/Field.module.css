@@ -1,0 +1,82 @@
+.fieldContainer {
+    display: flex;
+    gap: 15px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    width: calc(100% - 40px);
+    align-items: center;
+    background-color: #fef5f5;
+    border: 1px solid #ffd6d6;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(255, 182, 193, 0.25);
+	box-sizing: border-box;
+}
+
+.input {
+    flex: 1;
+    padding: 14px 18px;
+    font-size: 1rem;
+    border: 2px solid #ffd6d6;
+    border-radius: 25px;
+    background-color: #fff;
+    color: #2F2F2F;
+    outline: none;
+    transition: all 0.3s ease;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.input:focus {
+    border-color: #616161;
+    box-shadow: 0 0 0 3px rgba(97, 97, 97, 0.2);
+}
+
+.input::placeholder {
+    color: #ffb6c1;
+    font-style: italic;
+}
+
+.addButton {
+    padding: 14px 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #424242;
+    background: linear-gradient(135deg, #F5F5F5 0%, #E8E8E8 100%);
+    border: 1px solid #E0E0E0;
+    border-radius: 25px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(224, 224, 224, 0.5);
+    transition: all 0.3s ease;
+    outline: none;
+    white-space: nowrap;
+    min-width: 180px;
+}
+
+.addButton:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(224, 224, 224, 0.6);
+    background: linear-gradient(135deg, #E8E8E8 0%, #D0D0D0 100%);
+    color: #333333; 
+}
+
+.addButton:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(224, 224, 224, 0.5);
+}
+
+.addButton:disabled {
+    background: #cccccc;
+    color: #999999;
+    border: 1px solid #cccccc;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+.addButton:disabled:hover {
+    transform: none;
+    box-shadow: none;
+}
